@@ -1,0 +1,17 @@
+# Credentials & environment secrets (CRITICAL)
+.env
+airflow_app/include/google_creds.json
+*.pem
+*.key
+
+# Dependencies & build output
+.venv/
+node_modules/
+frontend/dist/
+
+# Caches & local Astro state
+__pycache__/
+*.pyc
+.pytest_cache/
+airflow_app/.astro/
+.DS_Store

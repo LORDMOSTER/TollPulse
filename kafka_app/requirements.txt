@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+kafka-python
+gspread
+google-auth

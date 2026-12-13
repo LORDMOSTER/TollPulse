@@ -1,0 +1,28 @@
+[project]
+name = 'astro_temp'
+version = '0.1.0'
+requires-python = '>=3.13'
+dependencies = [
+    'apache-airflow==3.4.*',
+    'gspread',
+    'google-auth',
+]
+
+[tool.astro]
+
+[tool.uv]
+constraint-dependencies = [
+    'apache-airflow==3.4.0+astro.1',
+    'apache-airflow-task-sdk==1.4.0+astro.1',
+    # Astro Runtime 3.4-1 (Python 3.14) constrains these. astro writes them.
+    'SQLAlchemy==2.0.57',
+]
+environments = [
+    "sys_platform == 'linux'",
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+]
+
+[[tool.uv.index]]
+name = 'astronomer'
+url = 'https://pip.astronomer.io/v2/'
+default = true
